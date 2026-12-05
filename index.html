@@ -100,7 +100,7 @@ h3{font-size:clamp(21px,2vw,28px)}
 </style>
 <div id="load" role="dialog" aria-label="تحميل العرض">
  <div>
-  <div class="yrs"><span id="ly">1879</span> — 1955</div>
+  <div class="yrs">1879 — <span id="ly">1879</span></div>
   <div class="bar"><i id="lb"></i></div>
   <div class="msg" id="lm">جارٍ انحناء الزمكان…</div>
   <button id="start">ابدأ العرض</button>
@@ -250,7 +250,7 @@ h3{font-size:clamp(21px,2vw,28px)}
 <style>
 .demo{position:relative;border:1px solid var(--line);background:rgba(0,0,0,.55);aspect-ratio:4/3}
 .demo canvas{position:absolute;inset:0;width:100%;height:100%}
-.perrin .ph{aspect-ratio:555/300;background:#e9e6de}.perrin .ph img{object-fit:contain;filter:grayscale(1) invert(1)}
+.perrin .ph{aspect-ratio:16/7;background:#e9e6de}.perrin .ph img{object-fit:contain;filter:grayscale(1) contrast(1.2)}
 .demo .lab{position:absolute;top:10px;inset-inline-start:12px;font-size:.75em;color:var(--mut)}
 </style>
 <section class="slide" data-scene="brown" data-sp="1" data-t="الحركة البراونية" data-fx="brown"
@@ -265,7 +265,7 @@ h3{font-size:clamp(21px,2vw,28px)}
     <div class="legend r"><span><b>⟨x²⟩</b>متوسط مربع الإزاحة</span><span><b>D</b>معامل الانتشار</span><span><b>t</b>الزمن</span></div>
     <p class="note r">قيمتها: ربطت حركة يمكن ملاحظتها بعالم مجهري لا يُرى مباشرة، وقدّمت تنبؤًا قابلًا للاختبار دعم وجود الذرات.</p>
    </div>
-   <div style="display:grid;gap:12px"><div class="demo r"><canvas id="bw"></canvas><span class="lab">محاكاة: مسار جسيم واحد عبر الزمن</span></div>
+   <div style="display:grid;gap:12px"><div class="demo r" style="aspect-ratio:16/7"><canvas id="bw"></canvas><span class="lab">محاكاة: مسار جسيم واحد عبر الزمن</span></div>
     <div class="r perrin"><figure class="ph empty" data-web="PerrinPlot2.svg" data-local="img/web/perrin.png"><img alt="رسم جان بيران لمسارات جسيمات"><figcaption>رسم جان بيران (1909): مسارات حقيقية أكدت تنبؤ أينشتاين</figcaption></figure></div></div>
   </div>
  </div>
